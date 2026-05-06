@@ -1,0 +1,29 @@
+else if (number2 > number1){
+$winner.html(“Player Two Wins”);
+for (i=0; i<playedCards.length; i++) {
+secondPlayer.push(playedCards[i]);
+} else if (number1 == number2) {
+$winner.html(“This means war!”);
+for (i=0; i<3; i++){
+playedCards.push(firstPlayer[0]);
+playedCards.push(secondPlayer[0]);
+firstPlayer.splice(0,1);
+secondPlayer.splice(0,1);
+}
+$firstPlayerSuit.css(“display”, “none”);
+$secondPlayerSuit.css(“display”, “none”);
+numberImg1 = “<img style=’height:14rem;’ src=’./images/cards.png’/>”;
+$firstPlayerNumber.html(numberImg1);
+numberImg2 = “<img style=’height:14rem;’ src=’./images/cards.png’/>”;
+$secondPlayerNumber.html(numberImg2);
+var audio = new Audio(‘card.mp3’);
+audio.play();
+window.setTimeout(function() {
+audio.play();
+}, 1000);
+window.setTimeout(function() {
+audio.play();
+}, 1800);
+}
+if (firstPlayer.length == 0 || secondPlayer.length == 0) { endGame(); }
+if (number1 > number2) { $firstPlayer.css(“border-color”, “red”);   … }

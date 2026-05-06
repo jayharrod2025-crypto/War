@@ -1,0 +1,105 @@
+body {margin: 5%;}
+
+h2 {margin: 1rem 0;}
+
+.flex {
+
+display: flex;
+
+justify-content: center;
+
+flex-wrap: wrap;
+
+.flexColumn {
+
+display: flex;
+
+flex-direction: column;
+
+margin: 0 2rem;
+
+width: 30%;
+
+#draw {
+
+border: solid 2px #000;
+
+width: 8rem;
+
+height: 2.5rem;
+
+text-align: center;
+
+cursor: pointer;
+
+.number {font-size: 3rem;}  This gives us a big number on our cards.
+
+.suit {width: 15rem;}
+
+.suit img {
+
+padding:.3rem;
+
+width: 15%;
+
+.player {
+
+border: solid 1px #000;
+
+width: 15rem;
+
+height: 20rem;
+
+text-align:center;
+
+.flex{
+
+flex-direction: column;
+
+}
+
+.flexColumn {
+
+margin: 1rem;
+
+if (number1<11){
+
+for (i=0; i<number1; i++) {
+
+$firstPlayerSuit.append(suit1);
+
+};
+
+} else {
+
+if (number1 == 11) {
+
+numberImg1 = “<img src=’./images/jack.png’/>”;
+
+$firstPlayerSuit.append(suit1);
+
+$firstPlayerNumber.html(numberImg1);
+
+}
+
+if (number1 == 12) {
+
+numberImg1 = “<img src=’./images/queen.png’/>”;
+
+$firstPlayerSuit.append(suit1);
+
+$firstPlayerNumber.html(numberImg1);
+
+}
+
+if (number1 == 13) {
+
+numberImg1 = “<img src=’./images/king.png’/>”;
+
+$firstPlayerSuit.append(suit1);
+
+$firstPlayerNumber.html(numberImg1);
+
+}
+
+}
