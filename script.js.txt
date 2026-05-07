@@ -27,3 +27,4 @@ audio.play();
 }
 if (firstPlayer.length == 0 || secondPlayer.length == 0) { endGame(); }
 if (number1 > number2) { $firstPlayer.css(“border-color”, “red”);   … }
+<input value=”answer” id=”answer”></input>
