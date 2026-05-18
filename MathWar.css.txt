@@ -1,0 +1,81 @@
+.winner {
+
+flex-grow: 1;
+
+}
+
+button {
+
+background-color: #4CAF50;                     /
+
+padding: 1rem;
+
+margin: 1rem;
+
+font-size: 1.3rem;
+
+color: #fff;
+
+}
+
+span {
+
+margin-left: 1rem;
+
+}
+
+.button:hover {
+
+color: red;
+
+cursor: pointer;
+
+}
+
+input {
+
+margin: 1rem 0;
+
+}
+
+.hidden {
+
+display: none;
+
+}
+
+p {
+
+font-size: 1.2rem;
+
+}
+
+$(“#mathOptions”).on(‘click’, function() {
+
+$(“.hidden”).css(“display”, “none”);
+
+$(“#options”).css(“display”, “block”);
+
+})
+
+$(“#compare”).on(‘click’, function() {
+
+$(“#options”).css(“display”, “none”);
+
+$(“#integers”).css(“display”, “block”);
+
+$(“#compareDirections”).css(“display”, “block”);
+
+$(“#one”).css(“display”, “block”);
+
+$(“#two”).css(“display”, “block”);
+
+})
+
+$(“#arithmetic”).on(‘click’, function() {
+
+$(“#options”).css(“display”, “none”);
+
+$(“#math”).css(“display”, “block”);                      ,
+
+})
